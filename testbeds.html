@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testbeds · iNet Intelligent Networks Lab</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 80 80%22%3E%3Cg stroke=%22%2313a3ab%22 stroke-width=%227%22 stroke-linecap=%22round%22%3E%3Cline x1=%2256%22 y1=%2216%22 x2=%2220%22 y2=%2248%22/%3E%3Cline x1=%2220%22 y1=%2248%22 x2=%2252%22 y2=%2276%22/%3E%3C/g%3E%3Crect x=%2245%22 y=%2236%22 width=%2215%22 height=%2242%22 rx=%227.5%22 fill=%22%2313a3ab%22/%3E%3Ccircle cx=%2258%22 cy=%2215%22 r=%2212%22 fill=%22%2313a3ab%22/%3E%3Ccircle cx=%2219%22 cy=%2248%22 r=%2213%22 fill=%22%2313a3ab%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1522);--alt:light-dark(#eef6f7,#0f1f30);--ink:light-dark(#0d1b2a,#e6eef5);--soft:light-dark(#4a5b6c,#a7b8c8);--line:light-dark(#d6e3e8,#22364a);--navy:#0b2540;--teal:#13a3ab;--tealink:light-dark(#0b7c84,#4fd1d8);--mtu:#0039a6;--card:light-dark(#ffffff,#112438)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.1;margin:0}
+h2{font-size:clamp(28px,4vw,42px);margin-bottom:14px}h3{font-size:19px}
+a{color:var(--tealink)}p{margin:0 0 14px;max-width:70ch}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}section.alt{background:var(--alt)}
+.lede{color:var(--soft);font-size:17px;margin-bottom:30px}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;background:var(--teal);color:#04222a}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid #ffffff66}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.ticks{list-style:none;padding:0;margin:0}.ticks li{padding:12px 0 12px 30px;border-bottom:1px solid var(--line);position:relative}
+.ticks li::before{content:"";position:absolute;left:4px;top:20px;width:10px;height:10px;border-radius:50%;background:var(--teal)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{font-size:14px;padding:6px 12px;border-radius:999px;background:var(--alt);border:1px solid var(--line)}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+</style>
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card p{color:var(--soft);font-size:15px;margin:10px 0 0}
+.theme .num{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--navy);margin-bottom:14px}
+.theme .lead{font-size:14px;color:var(--tealink);font-weight:600;margin-top:12px}
+</style>
+<style>
+.tbhero{background:var(--navy);color:#fff;padding:56px 0 44px}
+.tbhero h1{font-size:clamp(36px,5vw,54px)}.tbhero .lede{color:#b9cddb;max-width:80ch;margin:16px 0 22px}
+.jump{display:flex;flex-wrap:wrap;gap:8px}.jump a{color:#e4f1f6;text-decoration:none;font-weight:600;font-size:14.5px;padding:8px 14px;border-radius:999px;border:1px solid #ffffff40}
+.jump a:hover{background:#ffffff1a;border-color:var(--teal)}
+.status{margin-top:22px;color:#8fd8dd;font-size:15px;max-width:80ch}
+.bed{padding:64px 0;scroll-margin-top:64px}.bed:nth-of-type(even){background:var(--alt)}
+.bedtop{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+.bedtop .ic{flex:none;width:84px;height:72px;border-radius:16px;background:#eef6f7;border:1px solid var(--line);display:grid;place-items:center}.bedtop .ic img{width:74px;height:62px}
+.bedtop h2{margin:0}.bedtop .tt{color:var(--tealink);font-weight:600;font-size:17px;margin-top:4px}
+.bedbody{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:36px;align-items:start}
+.bedbody h3{font-size:16px;margin:18px 0 8px}
+.res{display:grid;gap:12px}
+.res .card{padding:16px 18px}.res b{display:block;font:700 26px/1.15 Sora,sans-serif;color:var(--tealink)}
+.res .lab{font-weight:600;font-size:14px;margin-top:4px}.res .card p{margin-top:4px}
+figure{margin:30px 0 0}figure img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px}
+figcaption{color:var(--soft);font-size:14.5px;margin-top:10px;max-width:90ch}
+.meta3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:26px}
+.meta3 h3{font-size:15px;margin:0 0 8px}.meta3 p{font-size:15px;color:var(--soft);margin:0}
+.tags span{background:var(--card)}
+.back{display:inline-block;margin-top:22px;font-weight:600;font-size:14.5px}
+.cta{background:var(--teal);color:#04222a;padding:56px 0}.cta h2{color:#04222a}.cta p{color:#073b42}
+.cta .btn{background:var(--navy);color:#fff;margin-top:10px}
+@media(max-width:860px){.bedbody{grid-template-columns:1fr}.meta3{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--navy) 94%,transparent);backdrop-filter:blur(8px);color:#fff}
+header .wrap{display:flex;align-items:center;gap:18px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;flex:none;text-decoration:none}
+.brand{color:#fff}.logo{height:46px;width:auto;display:block}
+nav{display:flex;gap:4px;margin-inline-start:auto;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;color:#d8e6ef;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px}
+nav a:hover{background:#ffffff14;color:#fff}
+@media(max-width:820px){header .wrap{flex-wrap:wrap;gap:0;padding-top:8px}nav{width:100%;margin:0 -12px}}
+</style>
+<header><div class="wrap">
+  <a class="brand" href="index.html"><svg class="logo" viewBox="0 0 330 112" role="img" aria-label="iNet Lab, Intelligent Networks Lab">
+  <g stroke="#13a3ab" stroke-width="7" stroke-linecap="round" fill="none">
+    <line x1="56" y1="16" x2="20" y2="48"/>
+    <line x1="20" y1="48" x2="52" y2="76"/>
+  </g>
+  <rect x="45" y="36" width="15" height="44" rx="7.5" fill="#13a3ab"/>
+  <circle cx="58" cy="15" r="12" fill="#13a3ab"/>
+  <circle cx="19" cy="48" r="13" fill="#13a3ab"/>
+  <text x="72" y="74" font-family="Sora, Inter, sans-serif" font-weight="700" font-size="50" fill="currentColor" letter-spacing="-1">Net Lab</text>
+  <text x="18" y="104" font-family="Inter, sans-serif" font-weight="500" font-size="17.5" fill="currentColor">Intelligent Networks Lab</text>
+</svg></a>
+  <nav class="scroll" aria-label="Sections">
+    <a href="index.html#research">Research</a><a href="index.html#projects">Projects</a><a href="testbeds.html" aria-current="page" style="background:#ffffff1f;color:#fff">Testbeds</a><a href="index.html#people">People</a><a href="index.html#publications">Publications</a><a href="index.html#news">News</a><a href="index.html#teaching">Teaching</a><a href="index.html#join">Join us</a><a href="#contact">Contact</a>
+  </nav>
+</div></header>
+
+<div class="tbhero" id="top"><div class="wrap">
+  <p style="color:#8fd8dd;font-weight:500;margin:0 0 14px;font-size:15px">iNet · Intelligent Networks Lab</p>
+  <h1>iNet testbeds</h1>
+  <p class="lede" id="tb-intro"></p>
+  <nav class="jump" id="jump" aria-label="Testbeds"></nav>
+  <p class="status" id="tb-status"></p>
+</div></div>
+
+<main id="beds"></main>
+
+<section class="cta"><div class="wrap">
+  <h2>Work with the testbeds</h2>
+  <p id="cta-text">We share the testbeds with research and industry partners for joint studies, student projects and collaborative proposals. Write to us to try one, reuse its code or plan an experiment together.</p>
+  <a class="btn" id="cta-mail" href="#">Email the lab</a>
+</div></section>
+
+<style>
+footer{background:var(--navy);color:#c9d8e4;padding:56px 0 28px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,auto);gap:36px;align-items:start}
+footer h2{color:#fff;font-size:28px}footer a{color:#8fe3e8}
+footer .mtu{background:#fff;border-radius:12px;padding:10px 14px;width:220px}
+footer .fine{grid-column:1/-1;max-width:none;border-top:1px solid #ffffff22;padding-top:18px;font-size:13.5px;color:#8ea5b8}
+@media(max-width:820px){footer .wrap{grid-template-columns:1fr}}
+</style>
+<footer id="contact"><div class="wrap">
+  <div><div style="color:#fff;margin-bottom:22px"><svg class="logo" style="height:64px" viewBox="0 0 330 112" role="img" aria-label="iNet Lab, Intelligent Networks Lab">
+  <g stroke="#13a3ab" stroke-width="7" stroke-linecap="round" fill="none">
+    <line x1="56" y1="16" x2="20" y2="48"/>
+    <line x1="20" y1="48" x2="52" y2="76"/>
+  </g>
+  <rect x="45" y="36" width="15" height="44" rx="7.5" fill="#13a3ab"/>
+  <circle cx="58" cy="15" r="12" fill="#13a3ab"/>
+  <circle cx="19" cy="48" r="13" fill="#13a3ab"/>
+  <text x="72" y="74" font-family="Sora, Inter, sans-serif" font-weight="700" font-size="50" fill="currentColor" letter-spacing="-1">Net Lab</text>
+  <text x="18" y="104" font-family="Inter, sans-serif" font-weight="500" font-size="17.5" fill="currentColor">Intelligent Networks Lab</text>
+</svg></div><h2>Contact</h2><p id="c-addr"></p></div>
+  <div id="c-links"></div>
+  <img class="mtu" src="assets/mtu-logo.png" alt="Munster Technological University, Ollscoil Teicneolaíochta na Mumhan">
+  <p class="fine" id="c-fine"></p>
+</div></footer>
+
+<script src="content.js"></script>
+<script>
+{
+const S = window.SITE, $ = id => document.getElementById(id), L = S.lab;
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+$('tb-intro').textContent = S.testbedsIntro;
+$('tb-status').textContent = S.testbedsStatus;
+$('jump').innerHTML = S.testbeds.map(t => `<a href="#${esc(t.id)}">${esc(t.name)}</a>`).join('');
+$('beds').innerHTML = S.testbeds.map(t => `<section class="bed" id="${esc(t.id)}" aria-labelledby="${esc(t.id)}-h"><div class="wrap">
+  <div class="bedtop"><div class="ic"><img src="${esc(t.icon)}" alt=""></div><div><h2 id="${esc(t.id)}-h">${esc(t.name)}</h2><div class="tt">${esc(t.title)}</div></div></div>
+  <div class="bedbody">
+    <div><p>${esc(t.summary)}</p><h3>What it does</h3><ul class="ticks">${t.does.map(d => `<li>${esc(d)}</li>`).join('')}</ul></div>
+    <div><h3 style="margin-top:0">Key results</h3><div class="res">${t.results.map(r => `<div class="card"><b>${esc(r.value)}</b><div class="lab">${esc(r.label)}</div><p>${esc(r.text)}</p></div>`).join('')}</div></div>
+  </div>
+  ${t.figure ? `<figure><img src="${esc(t.figure)}" alt="${esc(t.caption)}"><figcaption>${esc(t.caption)}</figcaption></figure>` : ''}
+  <div class="meta3">
+    <div><h3>Used for</h3><div class="tags">${t.uses.map(u => `<span>${esc(u)}</span>`).join('')}</div></div>
+    <div><h3>Built with</h3><div class="tags">${t.tools.map(u => `<span>${esc(u)}</span>`).join('')}</div></div>
+    <div><h3>Standards link</h3><p>${esc(t.standards)}</p></div>
+  </div>
+  <a class="back" href="#top">Back to all testbeds ↑</a>
+</div></section>`).join('');
+$('cta-mail').href = 'mailto:' + L.email; $('cta-mail').textContent = 'Email ' + L.email;
+$('c-addr').textContent = L.address;
+$('c-links').innerHTML = `<p><b style="color:#fff">Email</b><br>${esc(L.email)}</p>${L.phone ? `<p><b style="color:#fff">Phone</b><br>${esc(L.phone)}</p>` : ''}<p><a href="${esc(L.scholar)}">Google Scholar</a><br><a href="${esc(L.linkedin)}">LinkedIn</a></p>`;
+$('c-fine').textContent = `© ${new Date().getFullYear()} ${L.short}, ${L.name}, Munster Technological University`;
+const jump = () => { if (location.hash) { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); } };
+jump(); window.addEventListener('load', jump);
+}
+</script>
+</body>
+</html>

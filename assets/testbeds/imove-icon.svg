@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" width="120" height="100"><defs>
+<linearGradient id="lt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe6eb"/></linearGradient>
+<linearGradient id="ls" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#dfe6eb"/><stop offset="1" stop-color="#b9c6cf"/></linearGradient>
+<linearGradient id="dk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b4b57"/><stop offset="1" stop-color="#26333d"/></linearGradient>
+<linearGradient id="sc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3fc1cc"/><stop offset="1" stop-color="#0b3a53"/></linearGradient>
+<linearGradient id="sol" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f6f9c"/><stop offset="1" stop-color="#0b3a53"/></linearGradient>
+<radialGradient id="sh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#000" stop-opacity="0.18"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+</defs><ellipse cx="60" cy="92" rx="48" ry="5" fill="url(#sh)"/>
+<path d="M10 70 L60 50 L110 70 L60 90 Z" fill="#eef5f6" stroke="#b9c6cf"/>
+<path d="M26 64 L26 34 L40 28 L54 34 L54 64 L40 70 Z" fill="url(#lt)" stroke="#1a9aa8" stroke-width="1.2"/><path d="M40 70 L40 40 M26 34 L40 40 L54 34" stroke="#1a9aa8" stroke-width="1.2" fill="none"/>
+<path d="M56 62 L56 18 L70 12 L84 18 L84 62 L70 68 Z" fill="url(#lt)" stroke="#1a9aa8" stroke-width="1.2"/><path d="M70 68 L70 24 M56 18 L70 24 L84 18" stroke="#1a9aa8" stroke-width="1.2" fill="none"/>
+<path d="M82 74 L82 52 L94 47 L106 52 L106 74 L94 79 Z" fill="url(#lt)" stroke="#1a9aa8" stroke-width="1.2"/><path d="M94 79 L94 57 M82 52 L94 57 L106 52" stroke="#1a9aa8" stroke-width="1.2" fill="none"/>
+<g stroke="#1a9aa8" stroke-width="0.8" opacity="0.5"><line x1="60" y1="20" x2="60" y2="62"/><line x1="68" y1="23" x2="68" y2="65"/><line x1="76" y1="26" x2="76" y2="68"/></g>
+<path d="M60 30 L36 56 M60 30 L92 60" stroke="#e5b84b" stroke-width="1.6" stroke-dasharray="3 2"/></svg>

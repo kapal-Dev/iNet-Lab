@@ -51,7 +51,7 @@ nav a:hover{background:#ffffff14;color:#fff}
   <text x="18" y="104" font-family="Inter, sans-serif" font-weight="500" font-size="17.5" fill="currentColor">Intelligent Networks Lab</text>
 </svg></a>
   <nav class="scroll" aria-label="Sections">
-    <a href="#research">Research</a><a href="#projects">Projects</a><a href="#people">People</a><a href="#publications">Publications</a><a href="#news">News</a><a href="#teaching">Teaching</a><a href="#join">Join us</a><a href="#contact">Contact</a>
+    <a href="#research">Research</a><a href="#projects">Projects</a><a href="#testbeds">Testbeds</a><a href="#people">People</a><a href="#publications">Publications</a><a href="#news">News</a><a href="#teaching">Teaching</a><a href="#join">Join us</a><a href="#contact">Contact</a>
   </nav>
 </div></header>
 
@@ -117,6 +117,25 @@ nav a:hover{background:#ffffff14;color:#fff}
   <h2>Funded projects</h2>
   <p class="lede">European and national projects in which iNet members hold MTU roles.</p>
   <div class="grid" id="projlist"></div>
+</div></section>
+
+<style>
+.tb{background:var(--navy);color:#fff}.tb h2{color:#fff}.tb .lede{color:#b9cddb}
+.tbgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,265px),1fr));gap:16px}
+.tbc{display:flex;flex-direction:column;gap:10px;background:#ffffff0f;border:1px solid #ffffff26;border-radius:14px;padding:20px;color:#fff;text-decoration:none;transition:background .15s,border-color .15s}
+.tbc:hover{background:#ffffff1a;border-color:var(--teal)}
+.tbc .ic{width:64px;height:54px;border-radius:12px;background:#eef6f7;display:grid;place-items:center}.tbc .ic img{width:56px;height:47px}
+.tbc h3{font-size:22px;color:#fff}.tbc .tt{color:#8fd8dd;font-size:14.5px;font-weight:500;margin-top:-4px}
+.tbc .v{font:700 26px/1.1 Sora,sans-serif;color:var(--teal);margin-top:6px}.tbc .vt{color:#c9d8e4;font-size:14px}
+.tbc .more{margin-top:auto;padding-top:6px;color:#8fe3e8;font-weight:600;font-size:14.5px}
+.tbfoot{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between;margin-top:28px}
+.tbfoot p{color:#b9cddb;font-size:15px;margin:0;max-width:80ch}
+</style>
+<section id="testbeds" class="tb"><div class="wrap">
+  <h2>Testbeds</h2>
+  <p class="lede" id="tb-intro"></p>
+  <div class="tbgrid" id="tblist"></div>
+  <div class="tbfoot"><p id="tb-status"></p><a class="btn" href="testbeds.html">Explore all eight testbeds</a></div>
 </div></section>
 
 <style>
@@ -256,6 +275,10 @@ const icons = [
 $('themes').innerHTML = S.research.map((r,i) => `<article class="card theme"><div class="num"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4fd1d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${icons[i % icons.length]}</svg></div><h3>${esc(r.title)}</h3><p>${esc(r.text)}</p>${r.lead ? `<div class="lead">Lead: ${esc(r.lead)}</div>` : ''}</article>`).join('');
 
 $('projlist').innerHTML = S.projects.map(p => `<article class="card proj"><div class="top"><h3>${esc(p.name)}</h3><span class="badge ${esc(p.status)}">${esc(p.status)}</span></div><div style="font-weight:500">${esc(p.title)}</div><div class="meta">${esc(p.funder)} · ${esc(p.years)}</div><div class="money">${esc(p.budget)}</div><p>${esc(p.text)}</p></article>`).join('');
+
+$('tb-intro').textContent = S.testbedsIntro;
+$('tb-status').textContent = S.testbedsStatus;
+$('tblist').innerHTML = S.testbeds.map(t => { const r = t.results[t.card || 0]; return `<a class="tbc" href="testbeds.html#${esc(t.id)}"><div class="ic"><img src="${esc(t.icon)}" alt=""></div><h3>${esc(t.name)}</h3><div class="tt">${esc(t.title)}</div><div class="v">${esc(r.value)}</div><div class="vt">${esc(r.text)}</div><span class="more">Read more →</span></a>`; }).join('');
 
 const H = S.people.head;
 $('head').innerHTML = `${H.photo ? `<img src="${esc(H.photo)}" alt="${esc(H.name)}">` : ''}<div><h3 style="font-size:28px">${esc(H.name)}</h3><div class="role">${esc(H.role)}</div>${H.bio.map(p => `<p>${esc(p)}</p>`).join('')}<div class="lists"><div><h3>Recognition</h3><ul>${H.honours.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div><div><h3>Leadership and service</h3><ul>${H.service.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div><div class="links"><a href="${esc(L.scholar)}">Google Scholar</a><span aria-hidden="true">·</span><a href="${esc(L.linkedin)}">LinkedIn</a><span aria-hidden="true">·</span><span>${esc(L.email)}</span></div></div>`;
