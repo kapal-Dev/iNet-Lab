@@ -15,7 +15,7 @@ window.SITE = {
     name: "Intelligent Networks Lab",
     host: "Department of Computer Science · Faculty of Science and Informatics · Munster Technological University, Cork",
     tagline: "Intelligent, secure and sustainable networks for 6G and beyond.",
-    intro: "iNet studies the network fabric itself: how 5G-Advanced and 6G networks can control themselves with AI, keep data private under zero-trust rules, connect the ground with satellites and drones, cut their energy use, and carry quantum-secure links.",
+    intro: "iNet studies the network fabric itself: how 6G networks can control themselves with AI, keep data private under zero-trust rules, connect the ground with satellites and drones, cut their energy use, and carry quantum-secure links.",
     email: "kapal.dev@mtu.ie",
     phone: "", // optional, e.g. "+353 ..."
     address: "Department of Computer Science, MTU Bishopstown Campus, Cork, Ireland",
