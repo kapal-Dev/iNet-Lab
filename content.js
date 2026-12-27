@@ -26,9 +26,9 @@ window.SITE = {
 
   // Big numbers in the top band. Update whenever you like.
   stats: [
-    { value: "260+", label: "Publications listed on this site" },
-    { value: "€590k", label: "Research funding" },
-    { value: "43", label: "International collaborations, 2024–2026" },
+    { value: "260+", label: "Publications" },
+    { value: "€2.5M+", label: "Research funding" },
+    { value: "43", label: "International collaborations" },
     { value: "8", label: "Academic members" }
   ],
 
@@ -50,9 +50,9 @@ window.SITE = {
   // Testbeds: shown as cards on the home page and in full on testbeds.html.
   // To edit a testbed, change its text here. `id` is the link target (testbeds.html#isense);
   // `card` picks which result is shown on the home-page card (0 = first).
-  // `sns` lists the SNS JU Call 2027 topics a testbed fits; `howto` lists how partners can use it.
+  // `howto` lists how partners can use it.
   testbedsIntro: "Eight testbeds where we build, test and demonstrate AI-native 6G network functions end to end: sensing, mobility, trustworthy AI, positioning, post-quantum security, edge AI, smart factories and satellites. All eight run on one shared platform, so a result in one testbed carries straight into the next. Partners can use them for joint experiments, proposals and student projects.",
-  testbedsStatus: "Ready for the SNS JU Call 2027 (opens 14 January 2027, closes 15 April 2027). Each testbed lists the call topics it fits, and we welcome consortium partners. Detailed results, figures and demonstrations are available on request.",
+  testbedsStatus: "Detailed results, figures and demonstrations are available on request. We welcome partners for joint experiments and proposals.",
   testbeds: [
     { id: "isense", card: 0, name: "iSENSE", title: "Integrated sensing and communication",
       icon: "assets/testbeds/isense-icon.svg",
@@ -68,10 +68,6 @@ window.SITE = {
         { value: "58%", label: "Fewer ghost targets", text: "false detections per interval fall from 0.74 to 0.31 once static clutter is removed" }
       ],
       uses: ["Smart roads", "Public safety", "Drone detection", "Crowd monitoring"],
-      sns: [
-        { code: "STREAM-D-05", title: "ISAC for public policies", fit: "Sensing for public safety, crowd monitoring and smart roads, ready to trial with city and public-authority partners." },
-        { code: "EU–Korea", title: "ISAC for public safety and healthcare", fit: "Contactless sensing of people and vehicles with the same signals that carry data." }
-      ],
       howto: [
         "Test your sensing or detection algorithm on realistic street scenes",
         "Use iSENSE as the ISAC evaluation platform in a joint proposal",
@@ -94,10 +90,6 @@ window.SITE = {
         { value: "+1.5%", label: "Cost of safer routes", text: "extra path length that the radio-aware routes need" }
       ],
       uses: ["Connected robots", "Smart cities", "Connected vehicles", "Network planning"],
-      sns: [
-        { code: "EU–Japan", title: "Physical AI: autonomous robots, drones and vehicles", fit: "Robots and vehicles that plan their movement around radio coverage." },
-        { code: "STREAM-B-09", title: "EU–Taiwan cooperation on AI-enhanced RAN", fit: "AI-driven mobility and beam management inside the radio network." }
-      ],
       howto: [
         "Test mobility or beam-management AI on your own map or traffic",
         "Plan robot and vehicle routes with coverage in mind",
@@ -120,10 +112,6 @@ window.SITE = {
         { value: "98%", label: "Attack detection", text: "of jammed signals flagged by the trust gate before the AI acts on them" }
       ],
       uses: ["AI-RAN assurance", "Anti-jamming", "Safe automation", "AI certification"],
-      sns: [
-        { code: "STREAM-B-07", title: "Security and resilience by design for sovereign connected digital fabrics", fit: "Red-teaming and safe fallback for AI in the network, built in from the start." },
-        { code: "STREAM-D-04", title: "Telco AI Platform: a sovereign, vendor-agnostic European telco edge platform", fit: "Assurance of AI functions before they run on a shared telco platform." }
-      ],
       howto: [
         "Red-team your AI model before it is deployed",
         "Gather evidence for AI assurance and EU AI Act readiness",
@@ -146,10 +134,6 @@ window.SITE = {
         { value: "5.4–5.8 m", label: "A day without GNSS", text: "median 5G positioning error after 24 hours with no GNSS at all" }
       ],
       uses: ["Critical timing", "Transport", "Security and defence", "Energy grids"],
-      sns: [
-        { code: "STREAM-B-07", title: "Security and resilience by design for sovereign connected digital fabrics", fit: "Networks that keep positioning and timing when GNSS is jammed or spoofed." },
-        { code: "Large-scale pilots", title: "Resilient infrastructures and security", fit: "A ready scenario for pilots on critical timing for transport, energy and defence." }
-      ],
       howto: [
         "Assess how a network area copes with a GPS jammer",
         "Test jammer-finding and spoofing-detection methods",
@@ -172,10 +156,6 @@ window.SITE = {
         { value: "3.8×", label: "256-bit speed", text: "AES-256-GCM against today's 128-bit protection at 1,500-byte packets" }
       ],
       uses: ["PQC migration", "Mobile operators", "Government networks", "Finance"],
-      sns: [
-        { code: "STREAM-D-06", title: "Quantum Safe Security Project", fit: "A ready platform to measure and plan the post-quantum migration of a 6G network." },
-        { code: "STREAM-C-02", title: "Quantum Enhanced Connectivity", fit: "Quantum key distribution modelled alongside post-quantum cryptography." }
-      ],
       howto: [
         "Measure the cost of post-quantum security on your own traffic",
         "Build a quantum-risk inventory for an operator or public network",
@@ -198,10 +178,6 @@ window.SITE = {
         { value: "51% less", label: "Device energy", text: "per AI decision with adaptive placement: 193 mJ down to 95 mJ" }
       ],
       uses: ["AI-RAN", "Video analytics", "Robotics", "Multi-vendor operations"],
-      sns: [
-        { code: "STREAM-D-04", title: "Telco AI Platform: a sovereign, vendor-agnostic European telco edge platform", fit: "Placing and isolating AI workloads on a shared, vendor-agnostic edge." },
-        { code: "STREAM-B-09", title: "EU–Taiwan cooperation on AI-enhanced RAN", fit: "AI that runs inside the radio network without breaking its time-critical work." }
-      ],
       howto: [
         "Decide where each AI model should run: device, edge or cloud",
         "Check that AI workloads don't disturb radio functions",
@@ -224,10 +200,6 @@ window.SITE = {
         { value: "100% → 2.6%", label: "Worker safety", text: "of time the robot stands stopped with nobody in the zone, while every worker entry is caught" }
       ],
       uses: ["Industry 5.0", "AGV fleets", "Worker safety", "Motion control"],
-      sns: [
-        { code: "STREAM-D-02", title: "Smart Industry", fit: "Reliable coverage, time sync and worker safety for factory 6G." },
-        { code: "EU–Japan", title: "Physical AI: autonomous robots, drones and vehicles", fit: "AGV fleets and robot cells run by AI that can be audited." }
-      ],
       howto: [
         "Check whether a factory hall can carry control loops over 5G/6G",
         "Test time-sync designs for industrial devices",
@@ -249,10 +221,6 @@ window.SITE = {
         { value: "4% → 100%", label: "Public safety first", text: "of first-responder voice calls served: first come first served, then priority" }
       ],
       uses: ["Disaster response", "Rural coverage", "Maritime", "Public safety"],
-      sns: [
-        { code: "Large-scale pilots", title: "Terrestrial and non-terrestrial network integration", fit: "Ground and satellite networks working as one, for coverage everywhere." },
-        { code: "STREAM-B-07", title: "Security and resilience by design for sovereign connected digital fabrics", fit: "Priority service for first responders when ground sites fail." }
-      ],
       howto: [
         "Plan satellite coverage and passes for a region",
         "Test phone access without GNSS",
@@ -284,6 +252,26 @@ window.SITE = {
       funder: "Erasmus+ Capacity Building in Higher Education",
       budget: "€103,746 (MTU portion)",
       text: "Capacity building in ICT applications for sustainable environmental protection." },
+    { name: "SMARTQC", status: "Completed", years: "2021",
+      title: "Blockchain and Smart Contracts for Manufacturing Quality Control",
+      funder: "Industry project · Johnson & Johnson",
+      budget: "Industry funded",
+      text: "Blockchain and smart contracts to automate quality control and product release, with stronger data integrity and traceability. Dr Kapal Dev led the trust and security work package, at the Nimbus Research Centre, MTU." },
+    { name: "5G Slice Broker", status: "Completed", years: "2019–2021",
+      title: "Blockchain-Based Network Slicing for 5G Networks",
+      funder: "Industry project · Huawei",
+      budget: "Industry funded",
+      text: "Dynamic spectrum allocation, on-demand network slicing across providers and Wi-Fi offload settlement on a blockchain. Dr Kapal Dev led the trust and security work package at the CONNECT Centre, Trinity College Dublin." },
+    { name: "6G-PHYSEC", status: "Active", years: "2023–",
+      title: "Physical Layer Security for Trustworthy and Resilient 6G Systems",
+      funder: "COST Action CA22168",
+      budget: "COST networking funding",
+      text: "A European research network on physical-layer security for 6G. iNet takes part as a working group member." },
+    { name: "BEiNG-WISE", status: "Active", years: "2023–",
+      title: "Behavioral Next Generation in Wireless Networks for Cyber Security",
+      funder: "COST Action CA22104",
+      budget: "COST networking funding",
+      text: "A European research network on behavioural approaches to wireless cybersecurity. iNet takes part as a working group member." },
     { name: "VILLAGE", status: "Active", years: "2023–",
       title: "Virtual Innovative Learning Laboratories for Global Engineering Education",
       funder: "Horizon Europe · MSCA Staff Exchanges",
@@ -348,7 +336,7 @@ window.SITE = {
     // Postdocs, research assistants and students. Add names when ready.
     researchers: [
       { name: "MSCA Postdoctoral Fellow", role: "AI4Mobility in 6G", theme: "", photo: "" },
-      { name: "Research Assistant", role: "iNet Lab", theme: "", photo: "" }
+      { name: "Research Assistant", role: "Managing EU projects", theme: "", photo: "" }
     ]
   },
 
@@ -361,7 +349,7 @@ window.SITE = {
     { date: "Jun 2026", title: "TALENTS project starts", text: "Our €756,000 Horizon Europe MSCA Staff Exchanges project on AI-empowered green IoT is under way, with partners in six countries." },
     { date: "2026", title: "MSCA Postdoctoral Fellowship funded", text: "AI4Mobility in 6G (€264,000) is funded; the fellow joins iNet in January 2027." },
     { date: "2026", title: "Panel at IEEE ICC 2026", text: "Kapal Dev moderated the panel “Trustable Physical AI for Future Wireless Systems”." },
-    { date: "2026", title: "Bid to host IEEE ICCT 2027 in Cork", text: "iNet is leading a bid to host the IEEE International Conference on Consumer Technology at MTU on 10–11 June 2027, subject to IEEE approval." }
+    { date: "2026", title: "Hosting IEEE ICCT 2028 in Cork", text: "MTU will host the IEEE International Conference on Consumer Technology (ICCT) 2028 in Cork, with Kapal Dev as General Chair." }
   ],
 
 
@@ -395,10 +383,11 @@ window.SITE = {
   },
 
   join: {
-    text: "We welcome motivated PhD, MSc and postdoctoral researchers in 6G, network AI, security and privacy, and quantum networks. We also support applications for MSCA Postdoctoral Fellowships, Research Ireland and Horizon Europe programmes.",
+    text: "We welcome researchers and collaborators at all levels, on site in Cork or remotely: PhD, MSc and postdoctoral researchers in 6G, network AI, security and privacy, and quantum networks. We also support applications for MSCA Postdoctoral Fellowships, Research Ireland and Horizon Europe programmes.",
     roles: [
       { title: "PhD and research MSc", text: "Funded positions are posted here as projects start. Send a CV and a one-page research idea." },
       { title: "Postdoctoral fellows", text: "We host MSCA and Research Ireland fellowship applications in our research themes." },
+      { title: "Remote research collaboration", text: "Work with us from anywhere, at every career stage: from students to senior researchers, on joint papers, projects and proposals." },
       { title: "Industry partners", text: "Joint PhDs, collaborative projects and testbed studies on secure, AI-driven networks." }
     ]
   }
