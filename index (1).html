@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iNet Intelligent Networks Lab</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 80 80%22%3E%3Cg stroke=%22%2313a3ab%22 stroke-width=%227%22 stroke-linecap=%22round%22%3E%3Cline x1=%2256%22 y1=%2216%22 x2=%2220%22 y2=%2248%22/%3E%3Cline x1=%2220%22 y1=%2248%22 x2=%2252%22 y2=%2276%22/%3E%3C/g%3E%3Crect x=%2245%22 y=%2236%22 width=%2215%22 height=%2242%22 rx=%227.5%22 fill=%22%2313a3ab%22/%3E%3Ccircle cx=%2258%22 cy=%2215%22 r=%2212%22 fill=%22%2313a3ab%22/%3E%3Ccircle cx=%2219%22 cy=%2248%22 r=%2213%22 fill=%22%2313a3ab%22/%3E%3C/svg%3E">
+<meta name="claude:search" content="A complete website for a university research lab working on 6G, network AI, zero-trust security, sustainable and quantum networks. Visitors read about research themes, funded projects, people, the full publication list, news and openings, and can search, filter and sort publications. Deep navy and teal design with an illustrated network graph in the header. A lab homepage or academic group site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1522);--alt:light-dark(#eef6f7,#0f1f30);--ink:light-dark(#0d1b2a,#e6eef5);--soft:light-dark(#4a5b6c,#a7b8c8);--line:light-dark(#d6e3e8,#22364a);--navy:#0b2540;--teal:#13a3ab;--tealink:light-dark(#0b7c84,#4fd1d8);--mtu:#0039a6;--card:light-dark(#ffffff,#112438)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.1;margin:0}
+h2{font-size:clamp(28px,4vw,42px);margin-bottom:14px}h3{font-size:19px}
+a{color:var(--tealink)}p{margin:0 0 14px;max-width:70ch}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}section.alt{background:var(--alt)}
+.lede{color:var(--soft);font-size:17px;margin-bottom:30px}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;background:var(--teal);color:#04222a}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid #ffffff66}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--navy) 94%,transparent);backdrop-filter:blur(8px);color:#fff}
+header .wrap{display:flex;align-items:center;gap:18px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;flex:none;text-decoration:none}
+.brand{color:#fff}.logo{height:46px;width:auto;display:block}
+nav{display:flex;gap:4px;margin-inline-start:auto;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;color:#d8e6ef;text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px}
+nav a:hover{background:#ffffff14;color:#fff}
+@media(max-width:820px){header .wrap{flex-wrap:wrap;gap:0;padding-top:8px}nav{width:100%;margin:0 -12px}}
+</style>
+<header><div class="wrap">
+  <a class="brand" href="#top"><svg class="logo" viewBox="0 0 330 112" role="img" aria-label="iNet Lab, Intelligent Networks Lab">
+  <g stroke="#13a3ab" stroke-width="7" stroke-linecap="round" fill="none">
+    <line x1="56" y1="16" x2="20" y2="48"/>
+    <line x1="20" y1="48" x2="52" y2="76"/>
+  </g>
+  <rect x="45" y="36" width="15" height="44" rx="7.5" fill="#13a3ab"/>
+  <circle cx="58" cy="15" r="12" fill="#13a3ab"/>
+  <circle cx="19" cy="48" r="13" fill="#13a3ab"/>
+  <text x="72" y="74" font-family="Sora, Inter, sans-serif" font-weight="700" font-size="50" fill="currentColor" letter-spacing="-1">Net Lab</text>
+  <text x="18" y="104" font-family="Inter, sans-serif" font-weight="500" font-size="17.5" fill="currentColor">Intelligent Networks Lab</text>
+</svg></a>
+  <nav class="scroll" aria-label="Sections">
+    <a href="#director">Director</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#testbeds">Testbeds</a><a href="#people">People</a><a href="#publications">Publications</a><a href="#news">News</a><a href="#partners">Partners</a><a href="#join">Join us</a><a href="#contact">Contact</a>
+  </nav>
+</div></header>
+
+<style>
+.hero{background:var(--navy);color:#fff;padding:56px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(36px,5.4vw,58px);line-height:1.05}
+.hero .host{color:#8fd8dd;font-weight:500;margin:0 0 18px;font-size:15px}
+.hero .tag{font-size:clamp(19px,2.2vw,23px);color:#e4f1f6;margin:18px 0 12px}
+.hero .intro{color:#b9cddb}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+#net{width:100%;aspect-ratio:1.15;display:block}
+.stats{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #ffffff22;margin-top:40px}
+.stats div{padding:22px 20px 26px;border-inline-start:1px solid #ffffff22}.stats div:first-child{border:0;padding-inline-start:0}
+.stats b{display:block;font:700 clamp(28px,3.4vw,42px)/1 Sora,sans-serif;color:var(--teal)}
+.stats span{color:#b9cddb;font-size:14px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){border:0;padding-inline-start:0}}
+</style>
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1 id="h-name"></h1>
+      <p class="tag" id="h-tag"></p>
+      <p class="intro" id="h-intro"></p>
+      <div class="cta"><a class="btn" href="#research">Our research</a><a class="btn ghost" href="#join">Join the lab</a></div>
+    </div>
+    <svg id="net" viewBox="0 0 600 520" role="img" aria-label="Illustration of a network linking a satellite, a drone, base stations, a robot and devices"></svg>
+  </div>
+  <div class="wrap"><div class="stats" id="stats"></div></div>
+</div>
+
+<section id="director"><div class="wrap">
+  <h2>Lab Director</h2>
+  <div class="head" id="head"></div>
+</div></section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card p{color:var(--soft);font-size:15px;margin:10px 0 0}
+.theme .num{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--navy);margin-bottom:14px}
+.theme .lead{font-size:14px;color:var(--tealink);font-weight:600;margin-top:12px}
+</style>
+<section id="research" class="alt"><div class="wrap">
+  <h2>Research themes</h2>
+  <p class="lede">Five connected themes across AI, security, sustainability and quantum networking.</p>
+  <div class="grid" id="themes"></div>
+</div></section>
+
+<style>
+.proj{display:flex;flex-direction:column;gap:6px}
+.proj .top{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.badge{font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:light-dark(#dff3f4,#123b45);color:var(--tealink)}
+.badge.Starting{background:light-dark(#e3eafc,#1a2b55);color:light-dark(#0039a6,#9db8ff)}
+.badge.Completed{background:light-dark(#eceff2,#1e2a36);color:var(--soft)}
+.proj .meta{font-size:14px;color:var(--soft)}.proj .money{font-weight:600;font-size:15px}
+</style>
+<section id="projects"><div class="wrap">
+  <h2>Funded projects</h2>
+  <p class="lede">European and national projects in which iNet members hold MTU roles.</p>
+  <div class="grid" id="projlist"></div>
+</div></section>
+
+<style>
+.tb{background:var(--navy);color:#fff}.tb h2{color:#fff}.tb .lede{color:#b9cddb}
+.tbgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,265px),1fr));gap:16px}
+.tbc{display:flex;flex-direction:column;gap:10px;background:#ffffff0f;border:1px solid #ffffff26;border-radius:14px;padding:20px;color:#fff;text-decoration:none;transition:background .15s,border-color .15s}
+.tbc:hover{background:#ffffff1a;border-color:var(--teal)}
+.tbc .ic{width:64px;height:54px;border-radius:12px;background:#eef6f7;display:grid;place-items:center}.tbc .ic img{width:56px;height:47px}
+.tbc h3{font-size:22px;color:#fff}.tbc .tt{color:#8fd8dd;font-size:14.5px;font-weight:500;margin-top:-4px}
+.tbc .v{font:700 26px/1.1 Sora,sans-serif;color:var(--teal);margin-top:6px}.tbc .vt{color:#c9d8e4;font-size:14px}
+.tbc .more{margin-top:auto;padding-top:6px;color:#8fe3e8;font-weight:600;font-size:14.5px}
+.tbfoot{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between;margin-top:28px}
+.tbfoot p{color:#b9cddb;font-size:15px;margin:0;max-width:80ch}
+</style>
+<section id="testbeds" class="tb"><div class="wrap">
+  <h2>Testbeds</h2>
+  <p class="lede" id="tb-intro"></p>
+  <div class="tbgrid" id="tblist"></div>
+  <div class="tbfoot"><p id="tb-status"></p><a class="btn" href="testbeds.html">Explore all eight testbeds</a></div>
+</div></section>
+
+<style>
+.head{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:40px;align-items:start;margin-bottom:44px}
+.head img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:18px;background:#999}
+.head .role{color:var(--tealink);font-weight:600;margin:8px 0 16px}
+.lists{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:20px}
+.lists h3{font-size:16px;margin-bottom:8px}.lists ul{margin:0;padding-inline-start:18px;color:var(--soft);font-size:15px}.lists li{margin-bottom:4px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.links a{font-weight:600}
+.ppl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:14px}
+.person{display:flex;gap:14px;align-items:center}
+.av{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font:600 18px Sora,sans-serif;background:var(--navy);color:#8fe3e8;object-fit:cover}
+.person b{display:block;font-size:15px}.person span{display:block;font-size:13.5px;color:var(--soft)}
+.person .t{color:var(--tealink)}
+.sub{font-size:18px;margin:34px 0 14px}
+@media(max-width:720px){.head{grid-template-columns:1fr}.head img{max-width:260px}.lists{grid-template-columns:1fr}}
+</style>
+<section id="people" class="alt"><div class="wrap">
+  <h2>People</h2>
+  <h3 class="sub" style="margin-top:8px">Academic members</h3>
+  <div class="ppl" id="members"></div>
+  <h3 class="sub">Researchers</h3>
+  <div class="ppl" id="researchers"></div>
+</div></section>
+
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:20px}
+.tools input{flex:1 1 260px;font:16px Inter,sans-serif;min-height:46px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.chip{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.sel{font:16px Inter,sans-serif;min-height:46px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+#pubs .ci{font-size:13px;color:var(--tealink);font-weight:600;margin-top:4px}#pubs .au b{color:var(--ink)}
+#pubs{list-style:none;margin:0;padding:0}
+#pubs li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+#pubs .y{font:600 15px Sora,sans-serif;color:var(--tealink)}
+#pubs a{color:var(--ink);font-weight:600;text-decoration:none}#pubs a:hover{color:var(--tealink);text-decoration:underline}
+#pubs .au{font-size:14px;color:var(--soft);margin-top:3px}#pubs .ve{font-size:14px;font-style:italic;color:var(--soft)}
+.count{font-size:14px;color:var(--soft)}
+</style>
+<section id="publications"><div class="wrap">
+  <h2>Publications</h2>
+  <p class="lede">Papers by lab members, newest first. Citation counts are from <a id="sch" href="#">Google Scholar</a> and change over time.</p>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Search titles, authors or venues" aria-label="Search publications">
+    <select id="yr" class="sel" aria-label="Year"></select><select id="sort" class="sel" aria-label="Sort"><option value="new">Newest first</option><option value="cited">Most cited</option></select>
+  </div>
+  <p class="count" id="count"></p>
+  <ul id="pubs"></ul>
+  <button class="chip" id="more" style="margin-top:20px">Show more</button>
+</div></section>
+
+<style>
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px}
+.news .d{font:600 14px Sora,sans-serif;color:var(--tealink);margin-bottom:6px}
+</style>
+<section id="news" class="alt"><div class="wrap">
+  <h2>News</h2>
+  <div class="news" id="newslist"></div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.ticks{list-style:none;padding:0;margin:0}.ticks li{padding:12px 0 12px 30px;border-bottom:1px solid var(--line);position:relative}
+.ticks li::before{content:"";position:absolute;left:4px;top:20px;width:10px;height:10px;border-radius:50%;background:var(--teal)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{font-size:14px;padding:6px 12px;border-radius:999px;background:var(--alt);border:1px solid var(--line)}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+</style>
+<section id="partners"><div class="wrap two">
+  <div><h2>Partners and collaborators</h2><p class="lede" id="c-intro"></p></div>
+  <div><h3 class="sub" style="margin-top:0">Ireland</h3><div class="tags" id="cnat"></div>
+    <h3 class="sub">International</h3><div class="tags" id="cint"></div></div>
+</div></section>
+
+<style>
+.join{background:var(--teal);color:#04222a}.join h2{color:#04222a}.join .lede{color:#073b42}
+.join .card{background:#ffffffd9;border:0;color:#0d1b2a}.join .card p{color:#30444f}
+.join .btn{background:var(--navy);color:#fff;margin-top:24px}
+</style>
+<section id="join" class="join"><div class="wrap">
+  <h2>Join us</h2>
+  <p class="lede" id="j-text"></p>
+  <div class="grid" id="roles"></div>
+  <a class="btn" id="j-mail" href="#">Email the lab</a>
+</div></section>
+
+<style>
+footer{background:var(--navy);color:#c9d8e4;padding:56px 0 28px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,auto);gap:36px;align-items:start}
+footer h2{color:#fff;font-size:28px}footer a{color:#8fe3e8}
+footer .mtu{background:#fff;border-radius:12px;padding:10px 14px;width:220px}
+footer .fine{grid-column:1/-1;max-width:none;border-top:1px solid #ffffff22;padding-top:18px;font-size:13.5px;color:#8ea5b8}
+@media(max-width:820px){footer .wrap{grid-template-columns:1fr}}
+</style>
+<footer id="contact"><div class="wrap">
+  <div><div style="color:#fff;margin-bottom:22px"><svg class="logo" style="height:64px" viewBox="0 0 330 112" role="img" aria-label="iNet Lab, Intelligent Networks Lab">
+  <g stroke="#13a3ab" stroke-width="7" stroke-linecap="round" fill="none">
+    <line x1="56" y1="16" x2="20" y2="48"/>
+    <line x1="20" y1="48" x2="52" y2="76"/>
+  </g>
+  <rect x="45" y="36" width="15" height="44" rx="7.5" fill="#13a3ab"/>
+  <circle cx="58" cy="15" r="12" fill="#13a3ab"/>
+  <circle cx="19" cy="48" r="13" fill="#13a3ab"/>
+  <text x="72" y="74" font-family="Sora, Inter, sans-serif" font-weight="700" font-size="50" fill="currentColor" letter-spacing="-1">Net Lab</text>
+  <text x="18" y="104" font-family="Inter, sans-serif" font-weight="500" font-size="17.5" fill="currentColor">Intelligent Networks Lab</text>
+</svg></div><h2>Contact</h2><p id="c-addr"></p></div>
+  <div id="c-links"></div>
+  <img class="mtu" src="assets/mtu-logo.png" alt="Munster Technological University, Ollscoil Teicneolaíochta na Mumhan">
+  <p class="fine" id="c-fine"></p>
+</div></footer>
+
+<script>
+/* Always load the newest content files, so the browser never mixes an old and a new version. */
+{ const v = Date.now(); document.write('<script src="content.js?v=' + v + '"><\/script><script src="publications.js?v=' + v + '"><\/script>'); }
+</script>
+<script>
+{
+const S = window.SITE, $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const initials = n => n.replace(/^Dr\s+/,'').split(/\s+/).map(w => w[0]).slice(0,2).join('');
+const L = S.lab;
+
+try {
+$('h-name').textContent = L.name;
+$('h-tag').textContent = L.tagline;
+$('h-intro').textContent = L.intro;
+$('stats').innerHTML = S.stats.map(s => `<div><b>${esc(s.value)}</b><span>${esc(s.label)}</span></div>`).join('');
+} catch (e) { console.error(e); }
+
+
+try {
+const icons = [
+  '<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/><circle cx="12" cy="12" r="3"/>',
+  '<path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/>',
+  '<rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/>',
+  '<path d="M5 19c0-8 6-14 15-14 0 9-6 15-14 15"/><path d="M5 19l7-7"/>',
+  '<circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="9" ry="3.5"/><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(-60 12 12)"/>'
+];
+$('themes').innerHTML = S.research.map((r,i) => `<article class="card theme"><div class="num"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4fd1d8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${icons[i % icons.length]}</svg></div><h3>${esc(r.title)}</h3><p>${esc(r.text)}</p></article>`).join('');
+} catch (e) { console.error(e); }
+
+try {
+$('projlist').innerHTML = S.projects.map(p => `<article class="card proj"><div class="top"><h3>${esc(p.name)}</h3><span class="badge ${esc(p.status)}">${esc(p.status)}</span></div><div style="font-weight:500">${esc(p.title)}</div><div class="meta">${esc(p.funder)} · ${esc(p.years)}</div><div class="money">${esc(p.budget)}</div><p>${esc(p.text)}</p></article>`).join('');
+} catch (e) { console.error(e); }
+
+try {
+$('tb-intro').textContent = S.testbedsIntro;
+$('tb-status').textContent = S.testbedsStatus;
+$('tblist').innerHTML = S.testbeds.map(t => { const r = t.results[t.card || 0]; return `<a class="tbc" href="testbeds.html#${esc(t.id)}"><div class="ic"><img src="${esc(t.icon)}" alt=""></div><h3>${esc(t.name)}</h3><div class="tt">${esc(t.title)}</div><div class="v">${esc(r.value)}</div><div class="vt">${esc(r.text)}</div><span class="more">Read more →</span></a>`; }).join('');
+} catch (e) { console.error(e); }
+
+try {
+const H = S.people.head;
+$('head').innerHTML = `${H.photo ? `<img src="${esc(H.photo)}" alt="${esc(H.name)}">` : ''}<div><h3 style="font-size:28px">${esc(H.name)}</h3><div class="role">${esc(H.role)}</div>${H.bio.map(p => `<p>${esc(p)}</p>`).join('')}<div class="lists"><div><h3>Recognition</h3><ul>${H.honours.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div><div><h3>Leadership and service</h3><ul>${H.service.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div></div><div class="links"><a href="${esc(L.scholar)}">Google Scholar</a><span aria-hidden="true">·</span><a href="${esc(L.linkedin)}">LinkedIn</a><span aria-hidden="true">·</span><span>${esc(L.email)}</span>${L.email2 ? `<span aria-hidden="true">·</span><span>${esc(L.email2)}</span>` : ''}</div></div>`;
+
+const person = p => `<div class="person">${p.photo ? `<img class="av" src="${esc(p.photo)}" alt="">` : `<div class="av" aria-hidden="true">${esc(initials(p.name))}</div>`}<div><b>${esc(p.name)}</b><span>${esc(p.role)}</span>${p.theme ? `<span class="t">${esc(p.theme)}</span>` : ''}</div></div>`;
+$('members').innerHTML = S.people.members.map(person).join('');
+$('researchers').innerHTML = S.people.researchers.map(person).join('');
+} catch (e) { console.error(e); }
+
+try {
+$('sch').href = L.scholar;
+const pubs = window.PUBLICATIONS || [], STEP = 25;
+let shown = STEP;
+const years = [...new Set(pubs.map(p => p.year))].sort((a,b) => b-a);
+$('yr').innerHTML = '<option value="">All years</option>' + years.map(y => `<option>${esc(y)}</option>`).join('');
+const me = /\b(K Dev|Dev, K\.|D Kapal)\b/g;
+const drawPubs = () => {
+  const q = $('q').value.trim().toLowerCase(), y = $('yr').value;
+  let list = pubs.filter(p => (!y || p.year == y) && (!q || (p.title+' '+p.authors+' '+p.venue).toLowerCase().includes(q)));
+  if ($('sort').value === 'cited') list = [...list].sort((a,b) => (b.cites||0) - (a.cites||0));
+  $('count').textContent = `${list.length} of ${pubs.length} papers`;
+  $('pubs').innerHTML = list.slice(0, shown).map(p => {
+    const href = p.link || 'https://scholar.google.com/scholar?q=' + encodeURIComponent(p.title);
+    return `<li><span class="y">${esc(p.year)}</span><div><a href="${esc(href)}">${esc(p.title)}</a><div class="au">${esc(p.authors).replace(me, '<b>$1</b>')}</div>${p.venue ? `<div class="ve">${esc(p.venue)}</div>` : ''}${p.cites ? `<div class="ci">Cited by ${esc(p.cites.toLocaleString('en-IE'))}</div>` : ''}</div></li>`;
+  }).join('');
+  $('more').hidden = list.length <= shown;
+  $('more').textContent = `Show more (${list.length - shown} left)`;
+};
+const reset = () => { shown = STEP; drawPubs(); };
+$('q').addEventListener('input', reset); $('yr').addEventListener('change', reset); $('sort').addEventListener('change', reset);
+$('more').addEventListener('click', () => { shown += STEP; drawPubs(); });
+drawPubs();
+} catch (e) { console.error(e); }
+
+try {
+$('newslist').innerHTML = S.news.map(n => `<article class="card"><div class="d">${esc(n.date)}</div><h3>${esc(n.title)}</h3><p>${esc(n.text)}</p></article>`).join('');
+} catch (e) { console.error(e); }
+try {
+$('c-intro').textContent = S.collaborators.intro || '';
+$('cnat').innerHTML = S.collaborators.national.map(c => `<span>${esc(c)}</span>`).join('');
+$('cint').innerHTML = S.collaborators.international.map(c => `<span>${esc(c)}</span>`).join('');
+} catch (e) { console.error(e); }
+
+try {
+$('j-text').textContent = S.join.text;
+$('roles').innerHTML = S.join.roles.map(r => `<article class="card"><h3>${esc(r.title)}</h3><p>${esc(r.text)}</p></article>`).join('');
+$('j-mail').href = 'mailto:' + L.email; $('j-mail').textContent = 'Email ' + L.email;
+} catch (e) { console.error(e); }
+
+try {
+$('c-addr').textContent = L.address;
+$('c-links').innerHTML = `<p><b style="color:#fff">Email</b><br>${esc(L.email)}${L.email2 ? `<br>${esc(L.email2)}` : ''}</p>${L.phone ? `<p><b style="color:#fff">Phone</b><br>${esc(L.phone)}</p>` : ''}<p><a href="${esc(L.scholar)}">Google Scholar</a><br><a href="${esc(L.linkedin)}">LinkedIn</a></p>`;
+$('c-fine').textContent = `© ${new Date().getFullYear()} ${L.short}, ${L.name}, Munster Technological University`;
+} catch (e) { console.error(e); }
+
+try {
+/* Hero illustration: a small 6G network drawn as SVG */
+const svg = $('net'), NS = 'http://www.w3.org/2000/svg';
+const N = {
+  sat:[470,70], uav:[300,135], tA:[130,250], tB:[420,255], edge:[285,330], robot:[120,430], car:[260,460], phone:[430,440], iot:[525,380], q:[535,205]
+};
+const E = [['sat','uav'],['sat','tB'],['sat','q'],['uav','tA'],['uav','tB'],['tA','edge'],['tB','edge'],['tA','robot'],['edge','car'],['tB','phone'],['tB','iot'],['edge','phone'],['q','tB'],['robot','car']];
+const el = (t,a) => { const e = document.createElementNS(NS,t); for (const k in a) e.setAttribute(k,a[k]); return e; };
+const g = el('g',{});
+for (let i=0;i<40;i++) g.appendChild(el('circle',{cx:(i*137)%600,cy:(i*89)%520,r:i%5?1:1.6,fill:'#5d86a6',opacity:.5}));
+for (const [a,b] of E) {
+  const [x1,y1]=N[a],[x2,y2]=N[b];
+  g.appendChild(el('line',{x1,y1,x2,y2,stroke:'#1f4b6e','stroke-width':2}));
+  const p = el('circle',{r:3.5,fill:'#4fd1d8'});
+  const an = el('animateMotion',{dur:(2.4+((x1+y2)%17)/8)+'s',repeatCount:'indefinite',path:`M${x1},${y1} L${x2},${y2}`});
+  p.appendChild(an); g.appendChild(p);
+}
+const label = (x,y,t) => { const e = el('text',{x,y,fill:'#9fc3d8','font-size':14,'font-family':'Inter,sans-serif','text-anchor':'middle'}); e.textContent=t; g.appendChild(e); };
+const ring = (x,y,r) => g.appendChild(el('circle',{cx:x,cy:y,r,fill:'#0f3355',stroke:'#13a3ab','stroke-width':2}));
+const shape = (d,x,y) => { const e = el('path',{d,transform:`translate(${x-17} ${y-17}) scale(1.4)`,fill:'none',stroke:'#e6f6f8','stroke-width':1.8,'stroke-linecap':'round','stroke-linejoin':'round'}); g.appendChild(e); };
+const pics = {
+  sat:['M9 9l6 6M4 4l4 4-2 2-4-4zM16 16l4 4-2 2-4-4zM10 14l4-4M14 6a4 4 0 014 4',34,'Satellite'],
+  uav:['M5 7h4M15 7h4M7 7v3h10V7M10 10l-1 4h6l-1-4M12 14v3',30,'Drone'],
+  tA:['M12 4v16M8 20l4-8 4 8M7 7a7 7 0 000 6M17 7a7 7 0 010 6',32,'Base station'],
+  tB:['M12 4v16M8 20l4-8 4 8M7 7a7 7 0 000 6M17 7a7 7 0 010 6',32,'Base station'],
+  edge:['M5 6h14v5H5zM5 13h14v5H5zM8 8.5h.01M8 15.5h.01',36,'Edge AI'],
+  robot:['M7 9h10v8H7zM12 5v4M10 13h.01M14 13h.01M5 12v3M19 12v3',30,'Robot'],
+  car:['M5 15l2-5h10l2 5v3H5zM8 18v1M16 18v1M7 15h.01M17 15h.01',28,'Vehicle'],
+  phone:['M8 3h8v18H8zM11 18h2',28,'Device'],
+  iot:['M12 12h.01M8.5 8.5a5 5 0 017 0M6 6a8.5 8.5 0 0112 0M9 15h6v5H9z',26,'IoT sensor'],
+  q:['M12 12h.01M4 12a8 3 0 0016 0 8 3 0 00-16 0M8 5a3 8 30 008 14',28,'Quantum link']
+};
+for (const k in N) { const [x,y]=N[k],[d,r,t]=pics[k]; ring(x,y,r); shape(d,x,y); label(x,y+r+19,t); }
+svg.appendChild(g);
+} catch (e) { console.error(e); }
+}
+</script>
+</body>
+</html>

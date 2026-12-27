@@ -135,7 +135,10 @@ footer .fine{grid-column:1/-1;max-width:none;border-top:1px solid #ffffff22;padd
   <p class="fine" id="c-fine"></p>
 </div></footer>
 
-<script src="content.js"></script>
+<script>
+/* Always load the newest content file. */
+document.write('<script src="content.js?v=' + Date.now() + '"><\/script>');
+</script>
 <script>
 {
 const S = window.SITE, $ = id => document.getElementById(id), L = S.lab;
