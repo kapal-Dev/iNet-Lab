@@ -1,27 +1,15 @@
-# Partner logos
+# iNet Intelligent Networks Lab website
 
-Upload each logo here with exactly this file name (PNG, transparent or white background, about 400 px wide):
+The website of the Intelligent Networks Lab (iNet) at Munster Technological University, Cork.
 
-| Partner | File name |
-|---|---|
-| Dublin City University | dcu.png |
-| Trinity College Dublin | tcd.png |
-| University College Dublin | ucd.png |
-| Atlantic Technological University | atu.png |
-| Research Ireland CONNECT Centre | connect.png |
-| Research Ireland ADAPT Centre | adapt.png |
-| RINN AI | rinn-ai.png |
-| RINN Quantum | rinn-quantum.png |
-| University of Bologna | bologna.png |
-| University of Calabria | calabria.png |
-| National Sun Yat-sen University | nsysu.png |
-| Khalifa University | khalifa.png |
-| FORTH | forth.png |
-| National and Kapodistrian University of Athens | uoa.png |
-| DFKI | dfki.png |
-| Democritus University of Thrace | duth.png |
-| Stockholm University | stockholm.png |
-| Samsung R&D Institute Bengaluru | samsung.png |
-| Korea University | korea.png |
+## Editing
 
-A partner whose file is missing is shown by name, so you can add logos one at a time.
+- `content.js` holds all the text: lab details, research themes, projects, people, news, teaching, collaborators and the "Join us" section.
+- `publications.js` holds the publication list, one paper per line.
+- `assets/` holds the images (logos and photos).
+
+You don't need to change `index.html`. To edit on GitHub, open a file, click the pencil icon, make your change and click **Commit changes**. The live site updates within a minute or two.
+
+## Hosting
+
+The site is plain HTML with no build step. It is served by GitHub Pages from the `main` branch, root folder.

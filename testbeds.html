@@ -59,6 +59,8 @@ figcaption{color:var(--soft);font-size:14.5px;margin-top:10px;max-width:90ch}
 .meta3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:26px}
 .meta3 h3{font-size:15px;margin:0 0 8px}.meta3 p{font-size:15px;color:var(--soft);margin:0}
 .tags span{background:var(--card)}
+.sns{display:grid;gap:12px}.sns b{color:var(--tealink);font:600 13.5px Sora,sans-serif;display:block}.sns div{font-weight:600;font-size:15px}.sns p{font-weight:400;font-size:14.5px;color:var(--soft);margin:2px 0 0}
+.meta3 .ticks li{font-size:15px;padding:8px 0 8px 26px}.meta3 .ticks li::before{top:16px}
 .back{display:inline-block;margin-top:22px;font-weight:600;font-size:14.5px}
 .cta{background:var(--teal);color:#04222a;padding:56px 0}.cta h2{color:#04222a}.cta p{color:#073b42}
 .cta .btn{background:var(--navy);color:#fff;margin-top:10px}
@@ -106,7 +108,7 @@ nav a:hover{background:#ffffff14;color:#fff}
 
 <section class="cta"><div class="wrap">
   <h2>Work with the testbeds</h2>
-  <p id="cta-text">We share the testbeds with research and industry partners for joint studies, student projects and collaborative proposals. Write to us to try one, reuse its code or plan an experiment together.</p>
+  <p id="cta-text">We share the testbeds with research and industry partners for joint studies, student projects and collaborative proposals. Write to us to try one, request detailed results and figures, or plan a joint SNS JU 2027 proposal.</p>
   <a class="btn" id="cta-mail" href="#">Email the lab</a>
 </div></section>
 
@@ -152,11 +154,10 @@ $('beds').innerHTML = S.testbeds.map(t => `<section class="bed" id="${esc(t.id)}
     <div><p>${esc(t.summary)}</p><h3>What it does</h3><ul class="ticks">${t.does.map(d => `<li>${esc(d)}</li>`).join('')}</ul></div>
     <div><h3 style="margin-top:0">Key results</h3><div class="res">${t.results.map(r => `<div class="card"><b>${esc(r.value)}</b><div class="lab">${esc(r.label)}</div><p>${esc(r.text)}</p></div>`).join('')}</div></div>
   </div>
-  ${t.figure ? `<figure><img src="${esc(t.figure)}" alt="${esc(t.caption)}"><figcaption>${esc(t.caption)}</figcaption></figure>` : ''}
   <div class="meta3">
-    <div><h3>Used for</h3><div class="tags">${t.uses.map(u => `<span>${esc(u)}</span>`).join('')}</div></div>
-    <div><h3>Built with</h3><div class="tags">${t.tools.map(u => `<span>${esc(u)}</span>`).join('')}</div></div>
-    <div><h3>Standards link</h3><p>${esc(t.standards)}</p></div>
+    <div><h3>SNS JU Call 2027 fit</h3><div class="sns">${(t.sns||[]).map(x => `<div><b>${esc(x.code)}</b> ${esc(x.title)}<p>${esc(x.fit)}</p></div>`).join('')}</div></div>
+    <div><h3>How you can use it</h3><ul class="ticks">${(t.howto||[]).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>
+    <div><h3>Used for</h3><div class="tags">${t.uses.map(u => `<span>${esc(u)}</span>`).join('')}</div><h3 style="margin-top:18px">Standards link</h3><p>${esc(t.standards)}</p></div>
   </div>
   <a class="back" href="#top">Back to all testbeds ↑</a>
 </div></section>`).join('');
